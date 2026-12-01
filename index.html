@@ -412,16 +412,16 @@ function size(){const vw=innerWidth,vh=innerHeight-(vw<760?150:160);mob=vw<760;
 const flips=()=>mob?Math.ceil(page/2):Math.ceil(page/2);
 function render(instant){const f=flips();let d=0;
  if(!mob)leaves.forEach((l,k)=>{const on=k<f;if(l.classList.contains('f')!==on){l.style.transitionDelay=instant?'0s':(d++*0.09)+'s';l.style.zIndex=60+k;l.classList.add('turn');setTimeout(()=>l.classList.remove('turn'),1100);l.classList.toggle('f',on);setTimeout(()=>{l.style.zIndex=on?k+1:N-k;l.style.transitionDelay='0s'},instant?0:1100+d*90)}else l.style.zIndex=on?k+1:N-k});
- if(mob){strip.style.transition=instant?'none':'transform .55s cubic-bezier(.22,.8,.28,1)';strip.style.transform=`translateX(${-page*PW}px)`}else{const x=(f===0?-PW/2:f===N?PW/2:0);book.style.transform=`translateX(${x}px)`}
+ if(mob){strip.style.transition=instant?'none':'transform .42s cubic-bezier(.22,.8,.28,1)';strip.style.transform=`translateX(${-page*PW}px)`}else{const x=(f===0?-PW/2:f===N?PW/2:0);book.style.transform=`translateX(${x}px)`}
  const T=P.length,last=mob?T-1:T;let lbl;
  if(mob)lbl=page===0?'Portada':`${String(page+1).padStart(2,'0')} / ${T}`;else lbl=f===0?'Portada':f===N?'Contraportada':`${String(2*f).padStart(2,'0')}–${String(2*f+1).padStart(2,'0')} / ${T}`;
  document.getElementById('cnt').textContent=lbl;document.getElementById('bar').style.width=(mob?page/(T-1):f/N)*100+'%';
- if(typeof showFaces==='function')showFaces(instant?250:650);document.getElementById('prev').disabled=mob?page===0:f===0;document.getElementById('next').disabled=mob?page===T-1:f===N;
+ if(typeof showFaces==='function')showFaces(mob?0:(instant?250:650));document.getElementById('prev').disabled=mob?page===0:f===0;document.getElementById('next').disabled=mob?page===T-1:f===N;
 }
 const FACES=FACES0;let showT;
-function vis(){const f=flips();return mob?[page]:[2*f-1,2*f].filter(i=>i>=0&&i<P.length)}
+function vis(){const f=flips();return mob?[page-1,page,page+1].filter(i=>i>=0&&i<P.length):[2*f-1,2*f].filter(i=>i>=0&&i<P.length)}
 function showFaces(delay){clearTimeout(showT);const v=vis();FACES.forEach((x,i)=>{if(!v.includes(i))x.classList.remove('show')});
- showT=setTimeout(()=>{v.forEach(i=>{FACES[i].classList.remove('show');void FACES[i].offsetWidth;FACES[i].classList.add('show')});if(v.includes(8))sweep()},delay)}
+ showT=setTimeout(()=>{v.forEach(i=>{if(mob&&FACES[i].classList.contains('show'))return;FACES[i].classList.remove('show');void FACES[i].offsetWidth;FACES[i].classList.add('show')});if(mob?page===8:v.includes(8))sweep()},delay)}
 let touched=false,sw=null;
 function sweep(){if(touched||matchMedia('(prefers-reduced-motion:reduce)').matches)return;cancelAnimationFrame(sw);const t0=performance.now();
  const step=t=>{const k=(t-t0)/2600;if(k>=1||touched){if(!touched){ba.style.setProperty('--x','50%');rg.value=50}return}
