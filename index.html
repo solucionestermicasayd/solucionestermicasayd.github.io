@@ -93,7 +93,7 @@ main{flex:1;position:relative;display:flex;align-items:center;justify-content:ce
 .ba .hd i{position:absolute;top:50%;left:50%;width:2.8em;height:2.8em;border-radius:50%;background:var(--o);border:.22em solid #fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 .2em .6em rgba(0,0,0,.4)}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 /* índice */
-.toc a{display:grid;grid-template-columns:2.4em 1fr auto;align-items:baseline;gap:.6em;padding:.38em 0;border-bottom:1px solid var(--line);color:var(--c);text-decoration:none;cursor:pointer}
+.toc a{display:grid;grid-template-columns:2.4em 1fr auto;align-items:baseline;gap:.6em;padding:.24em 0;border-bottom:1px solid var(--line);color:var(--c);text-decoration:none;cursor:pointer}
 .toc a:hover b{color:var(--o)}
 .toc i{font:800 1.4em 'Barlow Condensed';color:var(--o);font-style:normal}
 .toc b{font:800 1.05em 'Barlow Condensed';text-transform:uppercase;letter-spacing:.01em;transition:color .2s}
@@ -202,6 +202,20 @@ I.ins='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><elli
 I.comp='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M11 7 5 21M13 7l6 14M8 15h8"/></svg>';
 I.hat='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M2 16h20v3H2z"/><path d="M10 8V5h4v3"/></svg>';
 I.wrench='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M15 4a5 5 0 0 0-5 7l-6 6a2 2 0 0 0 3 3l6-6a5 5 0 0 0 7-5l-3 1-3-3z"/></svg>';
+
+I.canu='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 17a9 9 0 0 1 18 0z"/><path d="M7 17a5 5 0 0 1 10 0"/></svg>';
+I.paint='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="4" y="3" width="13" height="5" rx="1"/><path d="M17 5.5h3v5H11v3"/><rect x="9" y="13.5" width="4" height="7" rx="1"/></svg>';
+I.scaf='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M5 3v18M19 3v18M5 8h14M5 14h14M5 20h14M5 8l14 6M5 14l14 6"/></svg>';
+I.gear='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>';
+I.weld='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m14 4 1.6 4.4L20 10l-4.4 1.6L14 16l-1.6-4.4L8 10l4.4-1.6z"/><path d="M3 21l6-6"/></svg>';
+I.tank='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v11c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 11.5c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>';
+I.build='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 21h18M6 21V9l6-5 6 5v12M10 21v-5h4v5"/></svg>';
+I.ship='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 15l2 5h14l2-5z"/><path d="M6 15V9h12v6M12 9V4M9 12h.01M12 12h.01M15 12h.01"/></svg>';
+I.users='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14c3 0 5 2 5 5"/></svg>';
+I.flag='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>';
+I.target='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="#fff"/></svg>';
+I.eye='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+I.fb='<svg viewBox="0 0 24 24" fill="none" stroke="#F28C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>';
 const DEFS=`<svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="clad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8F959B"/><stop offset=".18" stop-color="#F4F6F7"/><stop offset=".42" stop-color="#C9CED2"/><stop offset=".72" stop-color="#7C838A"/><stop offset="1" stop-color="#B7BCC0"/></linearGradient>
 <linearGradient id="ins" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9590F"/><stop offset=".25" stop-color="#FFB25E"/><stop offset=".55" stop-color="#F28C1E"/><stop offset="1" stop-color="#B8470A"/></linearGradient>
@@ -310,19 +324,36 @@ const P=[
  <div class="pg" style="justify-content:flex-end;color:#fff;padding-bottom:3.2em">
  <div class="k" style="color:var(--o)">Portafolio de servicios</div>
  <div class="t" style="color:#fff;font-size:4.4em;line-height:.88;margin-top:.15em">El calor,<br>bajo <em>control.</em></div>
- <div style="font-size:.9em;color:#D5D8DB;margin-top:.8em;max-width:18em;line-height:1.45">Aislamiento térmico, ingeniería y mantenimiento para la industria y el sector naval.</div></div>`,
+ <div style="font-size:.9em;color:#D5D8DB;margin-top:.8em;max-width:18em;line-height:1.45">Aislamiento térmico y servicios industriales para la industria y el sector marítimo.</div></div>`,
 /* 2 índice */ `<div class="grid"></div>${RH('Contenido')}<div class="pg">
- <div style="width:8.5em">${LOGO_L}</div>
- <div class="t" style="margin-top:.7em">Lo que vas<br>a <em>encontrar.</em></div>
- <nav class="toc nf" style="margin-top:1em">${[[3,'Nosotros'],[4,'Por qué aislar'],[5,'El sistema'],[6,'Servicios'],[7,'Dónde trabajamos'],[8,'Cómo trabajamos'],[9,'Antes y después'],[10,'Proyectos'],[12,'Contacto']].map(([n,t])=>`<a data-go="${n-1}"><i>${String(n).padStart(2,'0')}</i><b>${t}</b><span>Ver →</span></a>`).join('')}</nav>
+ <div style="width:6.5em">${LOGO_L}</div>
+ <div class="t" style="margin-top:.4em;font-size:2.2em">Lo que vas<br>a <em>encontrar.</em></div>
+ <nav class="toc nf" style="margin-top:.6em">${[[3,'Nosotros'],[4,'Misión y visión'],[5,'Valores y respaldo'],[6,'Por qué aislar'],[7,'El sistema'],[8,'Servicios'],[9,'Dónde trabajamos'],[10,'Cómo trabajamos'],[11,'Antes y después'],[12,'Proyectos'],[14,'Contacto']].map(([n,t])=>`<a data-go="${n-1}"><i>${String(n).padStart(2,'0')}</i><b>${t}</b><span>Ver →</span></a>`).join('')}</nav>
  </div>${RF(2)}`,
 /* 3 nosotros */ `${RH('Nosotros')}<div class="pg">
  <div class="k">Quiénes somos</div><div class="t">Mano de obra propia,<br><em>estándar internacional.</em></div>
  <div style="position:relative;margin-top:1em;height:47%">${ph('equipo','Nuestro equipo a bordo','100%','center 45%','big')}</div>
- <div class="p" style="margin-top:1.1em">Empresa colombiana de <b>ingeniería, construcción, mantenimiento y aislamiento térmico</b>, con base en Cartagena de Indias.</div>
+ <div class="p" style="margin-top:1.1em">Empresa colombiana de <b>aislamiento térmico y servicios industriales</b>, en operación <b>desde 2019</b> y con sede en Pasacaballos, Cartagena de Indias.</div>
  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6em;margin-top:auto">${[[I.hat,'Cuadrillas propias'],[I.ins,'En tierra y a bordo'],[I.shieldw,'Seguridad primero']].map(([i,t])=>`<div style="text-align:center;padding:.8em .3em;border:1px solid var(--line);border-radius:.6em"><div class="ic" style="margin:0 auto">${i}</div><div style="font:800 .95em 'Barlow Condensed';text-transform:uppercase;margin-top:.6em;line-height:1">${t}</div></div>`).join('')}</div>
  </div>${RF(3)}`,
-/* 4 por qué aislar */ `<div class="grid"></div>${RH('Por qué aislar')}<div class="pg">
+/* 4 misión y visión */ `<div class="grid"></div>${RH('Misión y visión')}<div class="pg">
+ <div class="k">Hacia dónde vamos</div><div class="t">Misión y <em>visión.</em></div>
+ <div style="margin-top:.9em"><div style="display:flex;gap:.9em;align-items:flex-start"><div class="ic" style="margin-top:.2em">${I.target}</div><div><div style="font:800 1.55em 'Barlow Condensed';text-transform:uppercase;line-height:1">Misión</div><div class="p" style="font-size:.74em;margin-top:.35em;line-height:1.5">Somos una empresa colombiana especializada en aislamientos térmicos, con soluciones para la industria y el sector marítimo. Prestamos servicios con altos estándares de calidad, seguridad y eficiencia, respaldados por un equipo humano altamente calificado y certificado. Nuestro propósito es optimizar el consumo energético, garantizar el confort de los espacios y aportar al cuidado del medio ambiente mediante soluciones innovadoras y sostenibles.</div></div></div></div>
+ <div style="position:relative;margin:.9em 0;height:6.2em">${ph('aislando','Aislamiento térmico, en obra','100%','center 40%')}</div>
+ <div><div style="display:flex;gap:.9em;align-items:flex-start"><div class="ic" style="margin-top:.2em">${I.eye}</div><div><div style="font:800 1.55em 'Barlow Condensed';text-transform:uppercase;line-height:1">Visión 2030</div><div class="p" style="font-size:.74em;margin-top:.35em;line-height:1.5">En el año 2030 seremos una empresa líder en el mercado nacional e internacional de aislamientos térmicos, reconocida por la innovación, la calidad y la excelencia de nuestros trabajos. Buscamos transformar la manera en que la industria y el sector marítimo gestionan la energía, con soluciones seguras, sostenibles y de alto impacto que generen confianza y satisfacción en nuestros clientes.</div></div></div></div>
+ </div>${RF(4)}`,
+/* 5 valores y respaldo */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
+ <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:1.4em 1.4em"></div>
+ <div class="dg" style="position:absolute;right:2.6em;bottom:0;width:1.6em;height:9em;background:linear-gradient(#FF8A00,#FF5500);transform:skewX(-24deg);transform-origin:bottom;opacity:.9"></div>
+ ${RH('Valores y respaldo')}<div class="pg" style="color:#fff">
+ <div class="k" style="color:var(--o)">Cómo trabajamos cada proyecto</div><div class="t" style="color:#fff">Nuestros <em>valores.</em></div>
+ <div style="margin-top:1em;display:flex;flex-direction:column;gap:.8em">
+ ${[["shieldw", "Calidad", "Altos estándares en cada trabajo."], ["users", "Respeto", "Valoramos la confianza de clientes y colaboradores."], ["flag", "Compromiso", "Cumplimos lo que prometemos en cada proyecto."], ["comp", "Disciplina", "Actuamos con responsabilidad y orden."], ["bolt", "Eficacia", "Resultados óptimos, de forma ágil y confiable."]].map(([i,t,d],n)=>`<div class="stp" style="--i:${n};display:flex;align-items:center;gap:.9em;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:.7em;padding:.75em .9em"><div class="ic" style="width:2.5em;height:2.5em;box-shadow:none">${I[i]}</div><div><div style="font:800 1.25em 'Barlow Condensed';text-transform:uppercase;line-height:1">${t}</div><div style="font-size:.7em;color:#C9CDD1;margin-top:.15em">${d}</div></div></div>`).join('')}
+ </div>
+ <div style="margin-top:auto;padding-top:.8em;border-top:1px solid rgba(255,255,255,.14)"><div style="font:700 .62em Montserrat;color:var(--o);letter-spacing:.05em">RESPALDO</div>
+ <div style="display:flex;gap:.6em;margin-top:.5em;flex-wrap:wrap">${['Afiliación vigente a ARL','Autoevaluación SG-SST · Res. 0312 de 2019'].map(x=>`<span style="display:inline-flex;align-items:center;gap:.5em;font:700 .64em Montserrat;border:1px solid rgba(242,140,30,.7);color:#fff;border-radius:2em;padding:.55em 1em"><span style="width:1.1em;height:1.1em;display:block">${I.shieldw}</span>${x}</span>`).join('')}</div></div>
+ </div>${RF(5)}</div>`,
+/* 6 por qué aislar */ `<div class="grid"></div>${RH('Por qué aislar')}<div class="pg">
  <div class="k">Beneficios</div><div class="t">Un buen aislamiento<br><em>se nota.</em></div>
  <div style="margin-top:.8em">
  ${[[B1,'Menos pérdida de calor','La energía se queda dentro de la tubería y del proceso.'],[B2,'Cero condensación','La barrera de vapor evita humedad, goteo y corrosión.'],[B3,'Personal protegido','Superficies seguras al contacto y un área de trabajo ordenada.']].map(([s,t,d])=>`<div class="ben"><div style="background:#fff;border:1px solid var(--line);border-radius:.6em;padding:.4em">${s}</div><div><b>${t}</b><span>${d}</span></div></div>`).join('')}
@@ -330,32 +361,32 @@ const P=[
  <div class="nf" style="margin-top:auto;background:#1E2124;color:#fff;border-radius:.7em;padding:1em 1.1em;display:flex;gap:.9em;align-items:center;position:relative;overflow:hidden">
  <div style="position:absolute;right:-1em;top:0;bottom:0;width:4em;background:linear-gradient(#FF8A00,#FF5500);transform:skewX(-20deg)"></div>
  <div class="ic" style="box-shadow:none">${I.heat}</div><div style="position:relative;padding-right:3em"><div style="font:800 1.15em 'Barlow Condensed';text-transform:uppercase;line-height:1">¿Aislamiento dañado o con goteo?</div><div style="font-size:.72em;color:#C9CDD1;margin-top:.3em">Lo revisamos en sitio y te decimos qué hacer.</div></div></div>
- </div>${RF(4)}`,
+ </div>${RF(6)}`,
 /* 5 sistema interactivo */ `${RH('El sistema')}<div class="pg">
  <div class="k">Toca cada capa</div><div class="t">Cuatro capas,<br><em>un solo sistema.</em></div>
  <div class="nf" id="anat" style="margin-top:.4em">
  <div style="width:78%;margin:0 auto">${SEC}</div>
  <div class="lbtn">${LAYERS.map((l,i)=>`<button type="button" data-i="${i}">${i+1} · ${l[0]}</button>`).join('')}</div>
  <div class="ldesc" id="ldesc"></div></div>
- </div>${RF(5)}`,
-/* 6 servicios */ `${RH('Servicios')}<div class="pg">
- <div class="k">Qué hacemos</div><div class="t">Todo el ciclo<br><em>del aislamiento.</em></div>
- <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75em;flex:1;margin-top:1em">
- ${[['aislando',I.ins,'Aislamiento térmico','Tuberías, equipos y ductos'],['maquinas',I.comp,'Ingeniería','Levantamiento y especificación'],['techo',I.hat,'Construcción','Obra con personal propio'],['brida',I.wrench,'Mantenimiento','Inspección y reposición']].map(([k,ic,t,d])=>`<div style="position:relative;border-radius:.6em;overflow:hidden;box-shadow:0 .3em 1em rgba(0,0,0,.18)">${ph(k,'','100%')}<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(20,23,26,.92))"></div><div style="position:absolute;left:.8em;right:.8em;bottom:.8em;color:#fff"><div class="ic" style="width:2.2em;height:2.2em;box-shadow:none">${ic}</div><div style="font:800 1.25em 'Barlow Condensed';text-transform:uppercase;margin-top:.45em;line-height:1">${t}</div><div style="font-size:.66em;color:#C9CDD1;margin-top:.2em">${d}</div></div></div>`).join('')}
- </div></div>${RF(6)}`,
-/* 7 dónde */ `${RH('Dónde trabajamos')}<div class="pg">
+ </div>${RF(7)}`,
+/* 8 servicios */ `${RH('Servicios')}<div class="pg">
+ <div class="k">Qué hacemos</div><div class="t">Nueve servicios,<br><em>un solo equipo.</em></div>
+ <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6em;flex:1;margin-top:1em;margin-bottom:.4em">
+ ${[["ins", "Aislamiento térmico", "Tuberías, equipos y ductos"], ["canu", "Cañuelas en poliuretano", "Fabricación a medida"], ["paint", "Sandblasting y pintura", "Preparación y protección de superficies"], ["scaf", "Armado de andamios", "Acceso seguro a la obra"], ["gear", "Metalmecánica", "Fabricación y reparación"], ["weld", "Soldadura de tubería", "Unión de líneas de tubería"], ["tank", "Pailería y montaje", "Estructuras y equipos"], ["build", "Obras civiles", "Adecuaciones y construcción"], ["ship", "Embarcaciones", "Cruceros, buques y otras"]].map(([i,t,d],n)=>`<div class="stp" style="--i:${n*.45};display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:.5em;padding:.6em .35em;border:1px solid var(--line);border-radius:.7em;background:#fff;box-shadow:0 .25em .8em rgba(30,33,36,.07)"><div class="ic" style="width:3em;height:3em;box-shadow:0 0 0 .22em #FDF1E3">${I[i]}</div><div style="font:800 1.02em 'Barlow Condensed';text-transform:uppercase;line-height:1">${t}</div><div style="font-size:.56em;color:#5a6167;line-height:1.3">${d}</div></div>`).join('')}
+ </div></div>${RF(8)}`,
+/* 9 dónde */ `${RH('Dónde trabajamos')}<div class="pg">
  <div class="k">Sectores</div><div class="t">En planta<br><em>y a bordo.</em></div>
  <div style="display:flex;flex-direction:column;gap:.8em;flex:1;margin-top:1em">
  <div style="position:relative;flex:1">${ph('chaqueta','','100%','center 30%')}<span class="pill" style="left:.8em;top:.8em">Industria</span><div class="tag big" style="font-size:.85em">Plantas, tanques y líneas de vapor</div></div>
  <div style="position:relative;flex:1.25">${ph('crucero','','100%','30% 55%')}<span class="pill o" style="left:.8em;top:.8em">Sector naval</span><div class="tag big" style="font-size:.85em">Cuartos de máquinas y HVAC de cruceros</div></div>
- </div></div>${RF(7)}`,
-/* 8 proceso */ `<div class="grid"></div>${RH('Cómo trabajamos')}<div class="pg">
+ </div></div>${RF(9)}`,
+/* 10 proceso */ `<div class="grid"></div>${RH('Cómo trabajamos')}<div class="pg">
  <div class="k">Método</div><div class="t">Cuatro pasos,<br><em>cero improvisación.</em></div>
  <div style="position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1;padding:1.4em 0 .6em">
  <div class="rail" style="position:absolute;left:1.35em;top:2.6em;bottom:2em;width:.75em;background:linear-gradient(90deg,#8F959B,#F4F6F7 35%,#7C838A);border-radius:.3em"><i></i></div>
  ${[[ST_IC.visita,'Visita técnica','Medimos y evaluamos en sitio.'],[ST_IC.diseno,'Diseño y cotización','Solución y presupuesto claros.'],[ST_IC.instal,'Instalación segura','Ejecución ordenada con cuadrilla propia.'],[ST_IC.mant,'Mantenimiento','Acompañamiento en operación.']].map(([ic,t,d],i)=>`<div class="stp" style="--i:${i};display:flex;align-items:center;gap:1em;position:relative"><div style="width:3.4em;height:3.4em;flex:none;border-radius:50%;background:${i==0?'#F28C1E':'#1E2124'};display:grid;place-items:center;box-shadow:0 0 0 .35em #fff,0 0 0 .45em #E3E6E9">${ic}</div><div style="flex:1;background:#fff;border:1px solid var(--line);border-radius:.6em;padding:.6em .9em"><div style="font:700 .6em Montserrat;color:var(--o2)">Paso ${i+1}</div><div style="font:800 1.3em 'Barlow Condensed';text-transform:uppercase;line-height:1">${t}</div><div style="font-size:.72em;color:#5a6167;margin-top:.15em">${d}</div></div></div>`).join('')}
- </div></div>${RF(8)}`,
-/* 9 antes/después */ `${RH('Resultados')}<div class="pg">
+ </div></div>${RF(10)}`,
+/* 11 antes/después */ `${RH('Resultados')}<div class="pg">
  <div class="k">Desliza para comparar</div><div class="t">Antes y <em>después.</em></div>
  <div class="ba nf" id="ba" style="margin-top:1em">
   <img src="${PHOTOS.despues}" alt="Después"><img class="bf" src="${PHOTOS.antes}" alt="Antes">
@@ -364,23 +395,30 @@ const P=[
   <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
  </div>
  <div class="p" style="font-size:.8em;margin-top:.8em">Reposición de aislamiento a bordo: de aislante deteriorado a un sistema nuevo y sellado.</div>
- </div>${RF(9)}`,
-/* 10 proyectos */ `${RH('Proyectos')}<div class="pg">
- <div class="k">Alcance</div><div class="t">De Cartagena<br><em>a Europa.</em></div>
- <div style="border:1px solid var(--line);border-radius:.6em;overflow:hidden;margin-top:1em;background:#fff">${ROUTE}</div>
- <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin-top:.8em;flex:1">
- ${ph('retiro','Reposición en planta','100%','center 40%')}${ph('brida2','Sellado de bridas','100%')}
- </div></div>${RF(10)}`,
-/* 11 europa */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
+ </div>${RF(11)}`,
+/* 12 proyectos */ `${RH('Proyectos')}<div class="pg">
+ <div class="k">Proyectos destacados</div><div class="t">De Cartagena<br><em>al mundo.</em></div>
+ <div style="border:1px solid var(--line);border-radius:.6em;overflow:hidden;margin-top:.9em;background:#fff"><svg class="ill" viewBox="0 0 300 92"><rect width="300" height="92" fill="url(#dots)"/>
+ <path d="M44,74 C96,8 176,4 238,22" fill="none" stroke="#F28C1E" stroke-width="2.5" stroke-dasharray="6 5"/>
+ <path d="M44,74 C112,50 192,42 252,58" fill="none" stroke="#1E2124" stroke-width="1.6" stroke-dasharray="3 4"/>
+ <g font-family="Montserrat" font-weight="800" font-size="11" fill="#1E2124">
+ <circle class="halo" cx="44" cy="74" r="11" fill="#F28C1E" opacity=".25"/><circle cx="44" cy="74" r="5.5" fill="#F28C1E"/><text x="56" y="86">Cartagena</text>
+ <circle cx="238" cy="22" r="5" fill="#1E2124"/><text x="206" y="14">Italia</text>
+ <circle cx="252" cy="58" r="5" fill="#1E2124"/><text x="214" y="82">Marsella</text></g></svg></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin-top:.8em">
+ ${[["TECNAVI", "Retiro prefabricado e instalación de aislamientos térmicos", "Desde 2023 · Italia"], ["Oceanos S.A.", "Mantenimiento de pinturas y aislamientos térmicos", "2019 · Cartagena, Colombia"], ["New Piping Sistem", "Retiro e instalación de aislamientos térmicos", "2024 · Marsella, Francia"], ["ElectriFRIsas", "Prefabricación e instalación de aislamiento térmico", "2022 · Cartagena, Colombia"]].map(([c,a,l],n)=>`<div class="stp" style="--i:${n};display:flex;flex-direction:column;gap:.35em;padding:.7em .75em;border:1px solid var(--line);border-left:.3em solid var(--o);border-radius:.6em;background:#fff;box-shadow:0 .25em .8em rgba(30,33,36,.07)"><div style="font:700 .56em Montserrat;color:var(--o2);letter-spacing:.04em">${l.toUpperCase()}</div><div style="font:800 1.3em 'Barlow Condensed';text-transform:uppercase;line-height:1">${c}</div><div style="font-size:.64em;color:#5a6167;line-height:1.35">${a}</div></div>`).join('')}
+ </div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin-top:.8em;flex:1;min-height:0">${ph('retiro','Reposición en planta','100%','center 40%')}${ph('brida2','Sellado de bridas','100%')}</div></div>${RF(12)}`,
+/* 13 europa */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
  <div style="position:absolute;inset:0">${ph('marsella','','100%','40% 30%')}</div>
  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,23,26,.35) 0%,rgba(20,23,26,0) 25%,rgba(20,23,26,.96) 68%)"></div>
  ${RH('A bordo')}
  <div style="position:absolute;right:2em;top:3em;width:44%;transform:rotate(3deg);z-index:2"><div style="background:#fff;padding:.4em .4em 1.6em;border-radius:.25em;box-shadow:0 .5em 1.4em rgba(0,0,0,.5)">${ph('equipo2','','8.5em')}<div style="font:700 .62em Montserrat;color:#1E2124;margin-top:.5em;text-align:center">Rumbo a la obra</div></div></div>
  <div class="pg" style="justify-content:flex-end;color:#fff">
- <div class="k" style="color:var(--o)">Rotterdam · Marsella · Palermo</div>
+ <div class="k" style="color:var(--o)">Italia · Marsella · Cartagena</div>
  <div class="t" style="color:#fff;font-size:3.3em">Listos para<br><em>embarcar.</em></div>
- <div style="font-size:.85em;color:#D5D8DB;line-height:1.5;max-width:21em;margin-top:.7em">Cuadrillas coordinadas que trabajan a bordo mientras el buque está atracado.</div></div>${RF(11)}</div>`,
-/* 12 contacto */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
+ <div style="font-size:.85em;color:#D5D8DB;line-height:1.5;max-width:21em;margin-top:.7em">Cuadrillas coordinadas que trabajan a bordo mientras el buque está atracado.</div></div>${RF(13)}</div>`,
+/* 14 contacto */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:1.4em 1.4em"></div>
  <div class="dg" style="position:absolute;right:2.6em;bottom:0;width:2.2em;height:14em;background:linear-gradient(#FF8A00,#FF5500);transform:skewX(-24deg);transform-origin:bottom"></div>
  <div class="pg" style="color:#fff">
@@ -391,7 +429,7 @@ const P=[
  <div><div style="font:800 1.3em 'Barlow Condensed';text-transform:uppercase;line-height:1">Agenda tu visita técnica</div><div style="font-size:.75em;color:#C9CDD1;margin-top:.4em">Escanea el código o escríbenos directo por WhatsApp.</div>
  <a href="https://wa.me/573143306566" target="_blank" rel="noopener" class="shine" style="display:inline-block;margin-top:.7em;background:var(--o);color:#fff;font:700 .72em Montserrat;padding:.6em 1em;border-radius:2em;text-decoration:none">Escribir por WhatsApp</a></div></div>
  <div style="margin-top:auto;display:flex;flex-direction:column;gap:.7em">
- ${[[I.phone,'WhatsApp · Teléfono','+57 314 330 6566'],[I.mail,'Correo','solucionestermicasayd@gmail.com'],[I.pin,'Base de operaciones','Cartagena de Indias, Colombia']].map(([i,l,v])=>`<div style="display:flex;gap:.8em;align-items:center"><span style="width:2.3em;height:2.3em;border:1.5px solid #F28C1E;border-radius:50%;display:grid;place-items:center;flex:none"><span style="width:1.15em;height:1.15em;display:block">${i}</span></span><span><span style="display:block;font:700 .58em Montserrat;color:var(--o)">${l}</span><span style="font-weight:600;font-size:.88em">${v}</span></span></div>`).join('')}
+ ${[[I.phone,'WhatsApp · Teléfono','+57 314 330 6566 · +57 301 447 8577'],[I.mail,'Correo','solucionestermicasayd@gmail.com'],[I.pin,'Sede','Pasacaballos, Cartagena de Indias, Colombia'],[I.fb,'Facebook','Construccion y soluciones termicas A&amp;D']].map(([i,l,v])=>`<div style="display:flex;gap:.8em;align-items:center"><span style="width:2.3em;height:2.3em;border:1.5px solid #F28C1E;border-radius:50%;display:grid;place-items:center;flex:none"><span style="width:1.15em;height:1.15em;display:block">${i}</span></span><span><span style="display:block;font:700 .58em Montserrat;color:var(--o)">${l}</span><span style="font-weight:600;font-size:.88em">${v}</span></span></div>`).join('')}
  </div></div></div>`
 ];
 
@@ -421,7 +459,7 @@ function render(instant){const f=flips();let d=0;
 const FACES=FACES0;let showT;
 function vis(){const f=flips();return mob?[page-1,page,page+1].filter(i=>i>=0&&i<P.length):[2*f-1,2*f].filter(i=>i>=0&&i<P.length)}
 function showFaces(delay){clearTimeout(showT);const v=vis();FACES.forEach((x,i)=>{if(!v.includes(i))x.classList.remove('show')});
- showT=setTimeout(()=>{v.forEach(i=>{if(mob&&FACES[i].classList.contains('show'))return;FACES[i].classList.remove('show');void FACES[i].offsetWidth;FACES[i].classList.add('show')});if(mob?page===8:v.includes(8))sweep()},delay)}
+ showT=setTimeout(()=>{v.forEach(i=>{if(mob&&FACES[i].classList.contains('show'))return;FACES[i].classList.remove('show');void FACES[i].offsetWidth;FACES[i].classList.add('show')});if(mob?page===10:v.includes(10))sweep()},delay)}
 let touched=false,sw=null;
 function sweep(){if(touched||matchMedia('(prefers-reduced-motion:reduce)').matches)return;cancelAnimationFrame(sw);const t0=performance.now();
  const step=t=>{const k=(t-t0)/2600;if(k>=1||touched){if(!touched){ba.style.setProperty('--x','50%');rg.value=50}return}
