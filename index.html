@@ -606,11 +606,7 @@ const P=[
  </div>
  <div class="p" style="font-size:.8em;margin-top:.8em">Preparación y pintura de equipos en sala de máquinas: del óxido a un acabado uniforme y protegido.</div>
  </div>${RF(7)}`,
-/* 8 galería de resultados */ `${RH('Resultados')}<div class="pg">
- <div class="k">Galería</div><div class="t">El cambio,<br><em>a simple vista.</em></div>
- <div style="display:flex;flex-direction:column;gap:.8em;margin-top:.9em;flex:1;min-height:0;margin-bottom:.4em">${[['Aislamiento de tuberías','antes','despues'],['Equipos en sala de máquinas','antes2','despues2']].map(([t,a,d])=>`<div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:.35em"><div style="font:800 1.05em 'Barlow Condensed';text-transform:uppercase;letter-spacing:.03em;color:var(--c);border-left:.2em solid var(--o);padding-left:.5em">${t}</div><div style="flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:.5em">${[[a,'Antes',''],[d,'Después',' o']].map(([k,l,c])=>`<div style="position:relative;min-height:0;border-radius:.5em;overflow:hidden;box-shadow:0 .2em .7em rgba(0,0,0,.18)"><img src="${PHOTOS[k]}" alt="${l}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="pill${c}" style="left:.5em;top:.5em">${l}</span></div>`).join('')}</div></div>`).join('')}</div>
- </div>${RF(8)}`,
-/* 9 proyectos */ `${RH('Proyectos')}<div class="pg">
+/* 8 proyectos */ `${RH('Proyectos')}<div class="pg">
  <div class="k">Proyectos destacados</div><div class="t">De Cartagena<br><em>al mundo.</em></div>
  <div style="border:1px solid var(--line);border-radius:.6em;overflow:hidden;margin-top:.8em;background:#fff;flex:none;box-shadow:0 .3em 1em rgba(30,33,36,.12)"><svg class="ill wmap" viewBox="0 0 300 141.4" style="display:block">
 <defs><linearGradient id="wmsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7DCF7"/><stop offset="1" stop-color="#9FCDF1"/></linearGradient>
@@ -637,11 +633,11 @@ const P=[
  ${[["malteria","Maltería Tropical","2019","Barranquilla|Colombia"],["oceanos","Océanos S.A.","2019","Cartagena|Colombia"],["electrifrio","Electrifrio SAS","2022","Cartagena|Colombia"],["tecnavi","Tecnavi","2023","Génova|Italia"],["dewave","De Wave Group","2025","Génova|Italia"],["piping","New Piping System","2026","Marsella|Francia"]].map(([k,nm,y,l],n)=>`<div class="cl" style="--i:${n}"><div class="cll"><img src="${LG[k][0]}" alt="${nm}" style="aspect-ratio:${LG[k][1]}"></div><div class="clf"><b>${y}</b><span>${l.split("|")[0]?l.split("|")[0]+"<br>":""}${l.split("|")[1]}</span></div></div>`).join('')}
  </div>
  <div style="font-size:.62em;color:#7a8087;line-height:1.4;margin-top:.7em">Prefabricación, retiro e instalación de aislamientos térmicos y mantenimiento de pinturas, en plantas y a bordo.</div>
- </div>${RF(9)}`,
+ </div>${RF(8)}`,
 /* 8 en obra */ `${RH('En obra')}<div class="pg">
  <div class="k">Nuestro equipo</div><div class="t">Trabajo real,<br><em>en cada frente.</em></div>
  <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:.6em;margin-top:.9em;flex:1;min-height:0;margin-bottom:.4em">${[['cobre','Tuberías de cobre','center 35%'],['aislando','Aislamiento a bordo','center 30%'],['chaqueta','Chaqueta metálica','center 40%'],['retiro','Retiro y reposición','center 40%'],['techo','Trabajo en altura','center 35%'],['maquinas','Cuartos de máquinas','center 40%']].map(([k,l,pos])=>`<div style="position:relative;min-height:0;height:100%">${ph(k,l,'100%',pos)}</div>`).join('')}</div>
- </div>${RF(10)}`,
+ </div>${RF(9)}`,
 /* 9 a bordo */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
  <div style="position:absolute;left:0;right:0;top:0;height:50%">${ph('crucero','','100%','50% 55%')}</div>
  <div style="position:absolute;left:0;right:0;top:0;height:50%;background:linear-gradient(180deg,rgba(20,23,26,.7) 0%,rgba(20,23,26,0) 30%,rgba(20,23,26,0) 62%,#1E2124 100%)"></div>
@@ -663,7 +659,15 @@ const P=[
  <a href="https://wa.me/573143306566" target="_blank" rel="noopener" class="shine" style="display:inline-block;margin-top:.7em;background:var(--o);color:#fff;font:700 .72em Montserrat;padding:.6em 1em;border-radius:2em;text-decoration:none">Escribir por WhatsApp</a></div></div>
  <div style="margin-top:auto;display:flex;flex-direction:column;gap:.7em">
  ${[[I.phone,'WhatsApp · Teléfono','+57 314 330 6566 · +57 301 447 8577'],[I.mail,'Correo','solucionestermicasayd@gmail.com'],[I.pin,'Sede','Pasacaballos, Cartagena de Indias, Colombia'],[I.fb,'Facebook','Construccion y soluciones termicas A&amp;D']].map(([i,l,v])=>`<div style="display:flex;gap:.8em;align-items:center"><span style="width:2.3em;height:2.3em;border:1.5px solid #F28C1E;border-radius:50%;display:grid;place-items:center;flex:none"><span style="width:1.15em;height:1.15em;display:block">${i}</span></span><span><span style="display:block;font:700 .58em Montserrat;color:var(--o)">${l}</span><span style="font-weight:600;font-size:.88em">${v}</span></span></div>`).join('')}
- </div></div></div>`
+ </div></div></div>`,
+/* 12 contraportada */ `<div class="dk" style="position:absolute;inset:0;background:#1E2124">
+ <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:1.4em 1.4em"></div>
+ <div class="dg" style="position:absolute;right:2.6em;bottom:0;width:2.2em;height:14em;background:linear-gradient(#FF8A00,#FF5500);transform:skewX(-24deg);transform-origin:bottom"></div>
+ <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:2em">
+ <div style="width:15em">${LOGO_D}</div>
+ <div class="t" style="color:#fff;font-size:2.4em;margin-top:1em;line-height:1">Aislamos con <em>precisión.</em></div>
+ <div style="font:600 .7em Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#B8BDC2;margin-top:1.6em">Pasacaballos · Cartagena de Indias · Colombia</div>
+ </div></div>`
 ];
 
 /* --- motor del libro --- */
