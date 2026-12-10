@@ -332,27 +332,30 @@ main{flex:1;position:relative;display:flex;align-items:center;justify-content:ce
 .chc b{font:800 2.4em/0.85 'Barlow Condensed';color:var(--o)}
 .chc strong{display:block;font:800 1.15em 'Barlow Condensed';letter-spacing:.05em;text-transform:uppercase}
 .chc span{display:block;font-size:.66em;color:#E3E6E9;line-height:1.4;margin-top:.15em}
-.face.show .chp .chl2{animation:chw2 10s linear forwards}
-.face.show .chp .chl3{animation:chw3 10s linear forwards}
-.face.show .chp .chs{animation:chsc 10s linear forwards}
-.face.show .chp .chb.c1{animation:chb1 10s linear forwards}
-.face.show .chp .chb.c2{animation:chb2 10s linear forwards}
-.face.show .chp .chb.c3{animation:chb3 10s linear forwards}
-.face.show .chp .chg i{animation:chgp 10s linear forwards}
+.face.show .chp .chl2{animation:chw2 12s linear infinite}
+.face.show .chp .chl3{animation:chw3 12s linear infinite}
+.face.show .chp .chl1{animation:chw1 12s linear infinite}
+.face.show .chp .chs{animation:chsc 12s linear infinite}
+.face.show .chp .chb.c1{animation:chb1 12s linear infinite}
+.face.show .chp .chb.c2{animation:chb2 12s linear infinite}
+.face.show .chp .chb.c3{animation:chb3 12s linear infinite}
+.face.show .chp .chg i{animation:chgp 12s linear infinite}
 .chp:not(.x) .chc.k1{opacity:1}
-.face.show .chp .chc.k1{animation:chk1 10s linear forwards}
-.face.show .chp .chc.k2{animation:chk2 10s linear forwards}
-.face.show .chp .chc.k3{animation:chk3 10s linear forwards}
-@keyframes chw2{0%,31%{clip-path:inset(0 100% 0 0);opacity:1}43%,100%{clip-path:inset(0 0 0 0);opacity:1}}
-@keyframes chw3{0%,64%{clip-path:inset(0 100% 0 0);opacity:1}76%,100%{clip-path:inset(0 0 0 0);opacity:1}}
-@keyframes chsc{0%,31%{left:0;opacity:0}32%{left:0;opacity:1}43%{left:calc(100% - .22em);opacity:1}44%{left:calc(100% - .22em);opacity:0}64%{left:0;opacity:0}65%{left:0;opacity:1}76%{left:calc(100% - .22em);opacity:1}77%,100%{left:calc(100% - .22em);opacity:0}}
-@keyframes chb1{0%{opacity:0;transform:translateY(.4em)}3%,30%{opacity:1;transform:none}33%,100%{opacity:0}}
+.face.show .chp .chc.k1{animation:chk1 12s linear infinite}
+.face.show .chp .chc.k2{animation:chk2 12s linear infinite}
+.face.show .chp .chc.k3{animation:chk3 12s linear infinite}
+.chl1{position:absolute;inset:0;clip-path:inset(0 100% 0 0)}
+@keyframes chw2{0%,31%{clip-path:inset(0 100% 0 0)}43%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes chw3{0%,64%{clip-path:inset(0 100% 0 0)}76%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes chw1{0%,88%{clip-path:inset(0 100% 0 0)}96%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes chsc{0%,31%{left:0;opacity:0}32%{left:0;opacity:1}43%{left:calc(100% - .22em);opacity:1}44%{left:calc(100% - .22em);opacity:0}64%{left:0;opacity:0}65%{left:0;opacity:1}76%{left:calc(100% - .22em);opacity:1}77%,87%{left:calc(100% - .22em);opacity:0}88%{left:0;opacity:1}96%{left:calc(100% - .22em);opacity:1}97%,100%{left:calc(100% - .22em);opacity:0}}
+@keyframes chb1{0%,88%{opacity:0}0.01%{opacity:1}30%{opacity:1;transform:none}33%{opacity:0}92%{opacity:0}96%,100%{opacity:1}}
 @keyframes chb2{0%,33%{opacity:0;transform:translateY(.4em)}36%,63%{opacity:1;transform:none}66%,100%{opacity:0}}
-@keyframes chb3{0%,66%{opacity:0;transform:translateY(.4em)}69%,100%{opacity:1;transform:none}}
+@keyframes chb3{0%,66%{opacity:0;transform:translateY(.4em)}69%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
 @keyframes chgp{from{width:0}to{width:100%}}
-@keyframes chk1{0%{opacity:0;transform:translateY(.5em)}3%,30%{opacity:1;transform:none}33%,100%{opacity:0}}
+@keyframes chk1{0%,30%{opacity:1;transform:none}33%,92%{opacity:0}96%,100%{opacity:1;transform:none}}
 @keyframes chk2{0%,33%{opacity:0;transform:translateY(.5em)}36%,63%{opacity:1;transform:none}66%,100%{opacity:0}}
-@keyframes chk3{0%,66%{opacity:0;transform:translateY(.5em)}69%,100%{opacity:1;transform:none}}
+@keyframes chk3{0%,66%{opacity:0;transform:translateY(.5em)}69%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
 /* === beneficios (pág. 6) === */
 .shn{transform:translateX(-20px)}
 .face.show .b1 .shn,.face.show .b3 .shn{animation:shine 3.6s ease-in-out infinite 1.2s}
@@ -646,7 +649,7 @@ const P=[
    <img src="${PHOTOS.chiller1}" alt="Antes: tubería sin aislamiento">
    <div class="chl2"><img src="${PHOTOS.chiller2}" alt="Proceso: aislamiento elastomérico"></div>
    <div class="chl3"><img src="${PHOTOS.chiller3}" alt="Después: acabado final"></div>
-   <i class="chs"></i>
+   <div class="chl1"><img src="${PHOTOS.chiller1}" alt=""></div><i class="chs"></i>
    <span class="chb c1">01 · Antes</span><span class="chb c2">02 · Proceso</span><span class="chb c3">03 · Después</span>
    <div class="chc k1"><b>01</b><div><strong>Estado inicial</strong><span>Tubería original sin aislamiento, con desgaste superficial y pérdida térmica.</span></div></div>
    <div class="chc k2"><b>02</b><div><strong>Aplicación del aislamiento</strong><span>Instalación técnica de aislamiento térmico elastomérico preformado.</span></div></div>
